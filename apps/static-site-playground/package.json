@@ -25,7 +25,7 @@
 	},
 	"devDependencies": {
 		"@feature-sliced/steiger-plugin": "^0.8.2",
-		"@types/react": "^19.3.0",
+		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
 		"steiger": "^0.10.0"
 	}
