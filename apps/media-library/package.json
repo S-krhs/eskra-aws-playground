@@ -20,10 +20,10 @@
 		"@eskra-aws-playground/repositories": "0.1.0",
 		"@eskra-aws-playground/shared-domains": "0.1.0",
 		"@hono/node-server": "^2.1.11",
-		"@hono/zod-openapi": "^1.6.3",
+		"@hono/zod-openapi": "^1.6.4",
 		"@tailwindcss/vite": "^4.3.5",
-		"@tanstack/react-query": "^5.108.4",
-		"@tanstack/react-virtual": "^3.14.30",
+		"@tanstack/react-query": "^5.108.6",
+		"@tanstack/react-virtual": "^3.14.32",
 		"hono": "^4.13.23",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
@@ -34,11 +34,11 @@
 		"@feature-sliced/steiger-plugin": "^0.8.2",
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
-		"@vitejs/plugin-react": "^6.3.0",
+		"@vitejs/plugin-react": "^6.3.1",
 		"daisyui": "^5.8.3",
-		"orval": "^8.50.0",
+		"orval": "^8.52.0",
 		"steiger": "^0.10.0",
-		"vite": "^8.4.0",
+		"vite": "^8.4.1",
 		"vite-plugin-pwa": "^2.0.0"
 	}
 }
