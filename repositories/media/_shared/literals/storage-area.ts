@@ -8,12 +8,7 @@
  * aside from the library, and `thumbnail` holds the thumbnails.
  */
 export type NamedMediaStorageArea =
-	| "pending"
-	| "inbox"
-	| "failed"
-	| "deleted"
-	| "archive"
-	| "thumbnail";
+	"pending" | "inbox" | "failed" | "deleted" | "archive" | "thumbnail";
 
 /** `other` is media filed into a folder of its own, which is where everything sorted ends up. */
 export type MediaStorageArea = NamedMediaStorageArea | "other";

@@ -3,5 +3,4 @@
 
 /** An operation's result; anything other than OK is handled explicitly by the route. */
 export type OperationResult<T, E extends { kind: string } = never> =
-	| { kind: "OK"; data: T }
-	| E;
+	{ kind: "OK"; data: T } | E;

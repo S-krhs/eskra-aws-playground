@@ -22,8 +22,8 @@
 		"validate": "npm run typecheck && npm run lint && npm run test"
 	},
 	"dependencies": {
-		"@sparticuz/chromium": "158.0.0",
+		"@sparticuz/chromium": "158.0.1",
 		"chromium-bidi": "159.0.8136-0",
-		"playwright-core": "1.65.1"
+		"playwright-core": "1.66.0"
 	}
 }
