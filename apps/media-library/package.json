@@ -24,7 +24,7 @@
 		"@tailwindcss/vite": "^4.3.5",
 		"@tanstack/react-query": "^5.108.7",
 		"@tanstack/react-virtual": "^3.14.34",
-		"hono": "^4.13.23",
+		"hono": "^4.13.28",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
 		"tailwindcss": "^4.3.3",
