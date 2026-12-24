@@ -41,7 +41,7 @@
 		"@biomejs/biome": "^2.6.11",
 		"@hono/zod-openapi": "^1.6.5",
 		"@types/node": "^26.6.12",
-		"prisma": "^7.10.1",
+		"prisma": "^8.0.1",
 		"prisma-zod-generator": "^3.3.1",
 		"sst": "^4.17.2",
 		"turbo": "^2.11.17",
