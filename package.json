@@ -38,8 +38,8 @@
 		"validate": "npm run typecheck && npm run lint && npm run test"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.11",
-		"@hono/zod-openapi": "^1.6.5",
+		"@biomejs/biome": "^2.6.12",
+		"@hono/zod-openapi": "^1.7.1",
 		"@types/node": "^26.6.12",
 		"prisma": "^7.10.1",
 		"prisma-zod-generator": "^3.3.1",
